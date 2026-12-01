@@ -5,13 +5,13 @@
 class Glow < Formula
   desc "Render markdown on the CLI, with pizzazz!"
   homepage "https://charm.land/"
-  version "3.0.0"
+  version "3.1.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/charmbracelet/glow/releases/download/v3.0.0/glow_3.0.0_Darwin_x86_64.tar.gz"
-      sha256 "b911b90622e686d44bc072112898584a601ed8353276b735835d8cdbcc27f660"
+      url "https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Darwin_x86_64.tar.gz"
+      sha256 "a4e47dc3b017558d9da5b6c74908e6ccb535c13d979feaca1bfc93a1cccdde78"
 
       define_method(:install) do
         bin.install "glow"
@@ -22,8 +22,8 @@ class Glow < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/charmbracelet/glow/releases/download/v3.0.0/glow_3.0.0_Darwin_arm64.tar.gz"
-      sha256 "4b8a9a32412c0525e4c239e65171706fc5beb6d423608d99fe16788d47b345d3"
+      url "https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Darwin_arm64.tar.gz"
+      sha256 "83b9436168493e5bf11b544f17282c1dee7ae68a0048e0d684813395145c9080"
 
       define_method(:install) do
         bin.install "glow"
@@ -37,8 +37,8 @@ class Glow < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charmbracelet/glow/releases/download/v3.0.0/glow_3.0.0_Linux_x86_64.tar.gz"
-      sha256 "13e05e4b2acc18d2aee44291aefe6325b077ec321b631a0cfa780e8e3bc33f78"
+      url "https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Linux_x86_64.tar.gz"
+      sha256 "cd7d25a9dda31e658b543b22628838f84fb4752d531ddbef882c3ef8133096d7"
       define_method(:install) do
         bin.install "glow"
         bash_completion.install "completions/glow.bash" => "glow"
@@ -48,8 +48,8 @@ class Glow < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charmbracelet/glow/releases/download/v3.0.0/glow_3.0.0_Linux_arm64.tar.gz"
-      sha256 "810c39f4691feb75e675a5f5f54b9fa091354e7599d9cf9c9fc9b97e47a99759"
+      url "https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Linux_arm64.tar.gz"
+      sha256 "909b02376eafd60480e19b2549aded0ee7e5533c438aa0bdabafcb144bc16991"
       define_method(:install) do
         bin.install "glow"
         bash_completion.install "completions/glow.bash" => "glow"
