@@ -5,15 +5,15 @@
 class Vhs < Formula
   desc "A tool for recording terminal GIFs"
   homepage "https://charm.land/"
-  version "2.0.0"
+  version "2.0.1"
   license "MIT"
 
   depends_on "ffmpeg"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Darwin_x86_64.tar.gz"
-      sha256 "2fa8617fb6de80c6830f8216566750b59dc31964a0052b1590baf3b48f897e1a"
+      url "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Darwin_x86_64.tar.gz"
+      sha256 "f83030b8caec560ba00635207e807b189b716eba6a2835374d557a93ec97dab1"
 
       define_method(:install) do
         bin.install "vhs"
@@ -24,8 +24,8 @@ class Vhs < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Darwin_arm64.tar.gz"
-      sha256 "a963b55d65031d8afc49fb8bf5093a552c18da23d89ed1769dc7ce93af7c4aa7"
+      url "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Darwin_arm64.tar.gz"
+      sha256 "fd6ebdca9c4d824926c6eaf1d52c3ab164d47b122bcd155dbcb5bb8d0c5d0438"
 
       define_method(:install) do
         bin.install "vhs"
@@ -39,8 +39,8 @@ class Vhs < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Linux_x86_64.tar.gz"
-      sha256 "d6c9a967824f4e324194c042f40bc692dc8441c0d60028d38ec8cb6f4924293b"
+      url "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Linux_x86_64.tar.gz"
+      sha256 "3924d3e9fc9ae84704171475c4bc3d139a22b292025ed9d1c26dca1bd73ae9f2"
       define_method(:install) do
         bin.install "vhs"
         bash_completion.install "completions/vhs.bash" => "vhs"
@@ -50,8 +50,8 @@ class Vhs < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Linux_arm64.tar.gz"
-      sha256 "ff115c662a7e725ad8d28680fab8a0a2d88a84d632d080b3aed8291b7c8f7c04"
+      url "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Linux_arm64.tar.gz"
+      sha256 "40dd3f91461e95c20193bbec9b76089d1c164638a883e1cc9c83b588036f77a0"
       define_method(:install) do
         bin.install "vhs"
         bash_completion.install "completions/vhs.bash" => "vhs"
