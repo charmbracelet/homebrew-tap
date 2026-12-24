@@ -5,13 +5,13 @@
 class Crush < Formula
   desc "A powerful terminal-based AI assistant for developers, providing intelligent coding assistance directly in your terminal."
   homepage "https://charm.sh/crush"
-  version "1.1.0"
+  version "1.2.0"
   license "FSL-1.1-MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Darwin_x86_64.tar.gz"
-      sha256 "3ffb223f6e2d58550cefb85d835b2eb7f949a43b4087a2c17c4ecf3a9119c7e9"
+      url "https://github.com/charmbracelet/crush/releases/download/v1.2.0/crush_1.2.0_Darwin_x86_64.tar.gz"
+      sha256 "f1b9a5fd6851c9569c2e58c7dd8695d058c17db89ae76e30e9ac9617a782f5ab"
 
       define_method(:install) do
         bin.install "crush"
@@ -22,8 +22,8 @@ class Crush < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Darwin_arm64.tar.gz"
-      sha256 "c6947caee78c21f19a0d2ab650544a8cdc4423363c5c1b32404af8fd260ef485"
+      url "https://github.com/charmbracelet/crush/releases/download/v1.2.0/crush_1.2.0_Darwin_arm64.tar.gz"
+      sha256 "7deb9877b7617f8c90792a2c51698ba2faf0115fc5c7bc55c5348f347af195a1"
 
       define_method(:install) do
         bin.install "crush"
@@ -37,8 +37,8 @@ class Crush < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Linux_x86_64.tar.gz"
-      sha256 "240c0f0635f2817432b57e9decdbb3b55e14fd0716ae51c25b7165993a4233b9"
+      url "https://github.com/charmbracelet/crush/releases/download/v1.2.0/crush_1.2.0_Linux_x86_64.tar.gz"
+      sha256 "56ab819cafcd095437cec9ea43c670e021c3338eaa3ec13303cc576b05e63284"
       define_method(:install) do
         bin.install "crush"
         bash_completion.install "completions/crush.bash" => "crush"
@@ -48,8 +48,8 @@ class Crush < Formula
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Linux_armv7.tar.gz"
-      sha256 "73eb0620db3cd95d60a469c7b9cdcdcbce62bebd54ae1ffa3ab2a6b2e620d097"
+      url "https://github.com/charmbracelet/crush/releases/download/v1.2.0/crush_1.2.0_Linux_armv7.tar.gz"
+      sha256 "9d893b64492f5fc77fd697a77dba83d65b1872e113d50d0a37b69a3f57a59f37"
       define_method(:install) do
         bin.install "crush"
         bash_completion.install "completions/crush.bash" => "crush"
@@ -59,8 +59,8 @@ class Crush < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Linux_arm64.tar.gz"
-      sha256 "91c386a23ee64420ec772f23f0db3b22c6964a3186595b1afdac2703500639d2"
+      url "https://github.com/charmbracelet/crush/releases/download/v1.2.0/crush_1.2.0_Linux_arm64.tar.gz"
+      sha256 "d091fecd3ce7cce55cc61d5392b6bf35108926e1fb6e81a9a291f405dd1ed699"
       define_method(:install) do
         bin.install "crush"
         bash_completion.install "completions/crush.bash" => "crush"
